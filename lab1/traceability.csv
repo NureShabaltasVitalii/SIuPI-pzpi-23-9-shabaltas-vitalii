@@ -1,0 +1,8 @@
+FR,User Story,Acceptance Criteria,Component / API,Future Test
+FR-01,US-01,AC-01-01; AC-01-02; AC-01-03,POST /issues; API routes + Service,test_create_issue_defaults_and_validation
+FR-02,US-02,AC-02-01; AC-02-02; AC-02-03,GET /issues; Service filtering,test_filter_status_priority_and_and
+FR-03,US-03,AC-03-01; AC-03-03; AC-03-04,PATCH /issues/{id}; Service + Database transaction,test_patch_partial_and_atomic
+FR-04,US-04,AC-04-01; AC-04-02; AC-04-03,PATCH /issues/{id}/status; Service state machine,test_all_status_transitions
+FR-05,US-03; US-05,AC-03-02; AC-05-01; AC-05-02; AC-05-03,PATCH /issues/{id}; GET /users,test_assign_unassign_and_reject_unknown_user
+FR-06,US-06,AC-06-01; AC-06-02; AC-06-03; AC-06-04,POST /issues/{id}/comments; GET /issues/{id}/comments,test_comments_author_validation_and_closed_issue
+FR-07,US-01; US-03; US-06,AC-01-02; AC-01-04; AC-03-03; AC-06-02,API schemas + Service + SQLite,test_validation_persistence_and_test_db_isolation
